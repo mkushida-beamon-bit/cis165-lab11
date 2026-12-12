@@ -1,6 +1,6 @@
 # CIS165 Lab 11 - Reverse an Array
 
-## Course Section: [Enter your section]
+## Course Section: [CIS-165-W099]
 
 # Initial Plan
 Create an integer array using a named constant called SIZE.
